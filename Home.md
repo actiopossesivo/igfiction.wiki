@@ -8,8 +8,8 @@ Welcome to the igfiction wiki!
     fontsize=14
     title=The Sample
 
-* width = windows width, and also picture width
-* fontize = Font Base Size
+* width = windows width, and also picture width. Picture **Height** would be 9/16 of **width**. So, if your width 960 px, then your height would be 540 px. Windows height shall using your desktop height.
+* fontize = Font Base Size.
 * Title = Your Fiction Title
 
 ### Initial Content
