@@ -1,15 +1,25 @@
 Welcome to the igfiction wiki!
 
+## Minimal
+
+### Config  
     [config]
     width=960
     fontsize=14
     title=The Sample
 
+* width = windows width, and also picture width
+* fontize = Font Base Size
+* Title = Your Fiction Title
+
+### Initial Content
     [title]
     pic=00.jpg
-    text=This is a text was an intro to your interactive fictions. Which you can create and edit in 'igf.ini'. It's a textfile and it's easy. To see more visit: https://github.com/actiopossesivo/igfiction/wiki
+    text=This is a text was an intro to your interactive fictions. 
     next=1
     act=start|Click here to start or click the forward button
+
+
 
 [start]
 text=... And, you are in some coffe shop. Seem that there is nobody here.
