@@ -1,18 +1,16 @@
 Welcome to the igfiction wiki!
 
-`[config]
-width=960
-fontsize=14
-title=The Sample
+    [config]
+    width=960
+    fontsize=14
+    title=The Sample
 
-[title]
-pic=00.jpg
-text=This is a text was an intro to your interactive fictions. Which you can create and edit in 'igf.ini'. It's a textfile and it's easy. To see more visit: https://github.com/actiopossesivo/igfiction/wiki
-next=1
-act=start|Click here to start or click the forward button
-'
+    [title]
+    pic=00.jpg
+    text=This is a text was an intro to your interactive fictions. Which you can create and edit in 'igf.ini'. It's a textfile and it's easy. To see more visit: https://github.com/actiopossesivo/igfiction/wiki
+    next=1
+    act=start|Click here to start or click the forward button
 
-`
 [start]
 text=... And, you are in some coffe shop. Seem that there is nobody here.
 next=1
