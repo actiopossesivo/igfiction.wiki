@@ -30,7 +30,6 @@ Try this
 	fontsize	= 11
 	keyword		= sample
 		
-
 ## Structure
 
 	[config]
@@ -45,6 +44,8 @@ Try this
 	
 	[section2]
 	text=this is section2
+	text=you see nothing, so you move on
+	goto=section3
 	
 	[room1]
 	text=you see room1
@@ -53,5 +54,8 @@ Try this
 	[room2]
 	text=you see room2
 	button=section1|back to section1
-		
+	
+	[section3]
+	text=you arrive in section3
+				
 As for now, the creativity has no limit.
