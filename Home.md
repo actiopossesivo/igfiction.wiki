@@ -1,4 +1,4 @@
-#IGFE Wiki
+# IGFE Wiki
 
 ## Minimal
 
