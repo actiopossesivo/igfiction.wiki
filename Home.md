@@ -1,4 +1,4 @@
-IGFE Wiki
+#IGFE Wiki
 
 ## Minimal
 
@@ -16,21 +16,6 @@ IGFE Wiki
 
 Try this
 	
-## Config options
-
-	[config]
-	width		= 800
-	height		= 480
-	vidheight	= 400
-	title		= The Story Title
-	bgcolor		= 000000
-	color		= ffffff
-	bgimage		= cover.jpg
-	fontname	= Tahoma
-	fontsize	= 11
-	keyword		= sample
-		
-
 ## Basic Structure
 
 	[config]
@@ -67,13 +52,47 @@ As for now, the creativity has no limit.
 
 ## Directives
 
+### Config options
+
+	[config]
+	width		= 800
+	height		= 480
+	vidheight	= 400
+	title		= The Story Title
+	bgcolor		= 000000
+	color		= ffffff
+	bgimage		= cover.jpg
+	fontname	= Tahoma
+	fontsize	= 11
+	keyword		= sample
+
+* title
+* keyword
+* width
+* height
+* vidheight
+* bgcolor
+* color
+* bgimage
+* fontname
+* fontsize
+
+### Scene
+	
 * scene
 * text
-* next
-* prev
-* spot
 * png
+* vid
+
+### Interaction (Story Line)
+
+* spot
 * button
 * vbutton
+* next
+* prev
+* goto
+
+### Game
+
 * score
-* vid
