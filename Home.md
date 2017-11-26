@@ -52,6 +52,8 @@ As for now, the creativity has no limit.
 
 ## Directives
 
+See: [[Sample-Scenario]]
+
 ### Config options
 
 	[config]
