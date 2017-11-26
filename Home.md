@@ -31,7 +31,7 @@ Try this
 	keyword		= sample
 		
 
-## Structure
+## Basic Structure
 
 	[config]
 	
@@ -60,9 +60,7 @@ Try this
 	scene=01.jpg
 	png=julia.png|0|80|400|400
 	text=Julia:: Now What you want to test?
-	vbutton=scoring|score
-	vbutton=spoting|hotspot
-	vbutton=choice|choices	
+	button=section1|back to section1
 
 	
 As for now, the creativity has no limit.
@@ -72,6 +70,8 @@ As for now, the creativity has no limit.
 * scene
 * text
 * next
+* prev
+* spot
 * png
 * button
 * vbutton
