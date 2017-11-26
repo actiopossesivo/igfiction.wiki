@@ -1,14 +1,57 @@
-Welcome to the igfiction Engine wiki!
+IGFE Wiki
 
 ## Minimal
 
 	[config]
 	title=The Example
+	keyword=sample
+	bgimage=cover.jpg
 
 	[begin]
-	scene=01.jpg
+	scene=00.jpg
 	text=This is a beginning scene of your interactive fictions, a visual novell.
 
 	[end]
 	text=the end
 
+Try this
+	
+## Config options
+
+	[config]
+	width		= 800
+	height		= 480
+	vidheight	= 400
+	title		= The Story Title
+	bgcolor		= 000000
+	color		= ffffff
+	bgimage		= cover.jpg
+	fontname	= Tahoma
+	fontsize	= 11
+	keyword		= sample
+		
+
+## Structure
+
+	[config]
+	
+	[begin]
+	next=yes
+	
+	[section1]
+	text=it's actually start here
+	button=room1|select room1
+	button=room1|select room1
+	
+	[section2]
+	text=this is section2
+	
+	[room1]
+	text=you see room1
+	button=section1|back to section1
+
+	[room2]
+	text=you see room2
+	button=section1|back to section1
+		
+As for now, the creativity has no limit.
