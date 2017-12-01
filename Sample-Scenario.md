@@ -1,6 +1,6 @@
 # scenario.ini 
 
-[config]
+	[config]
 	title=The Example
 	width=800
 	height=480
