@@ -1,6 +1,16 @@
 # Grinfico Wiki
 
-## Config
+## .Ini file format
+```ini
+[config]
+directive=...
+
+[begin]
+directive=....
+
+[section]
+directive=...
+```
 
 ### Minimals Setup
 
