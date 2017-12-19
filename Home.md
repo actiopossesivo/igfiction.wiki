@@ -26,7 +26,7 @@ welcome_wait=2
 ```
 
 ---
-##Config
+## Config
 
 ### Setting Directives
 
