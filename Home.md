@@ -121,7 +121,7 @@ scores=Handtohand||0||
 scores=Archery||0||
 ```
 
-Syntax: keys | [reserved] | initial_score | Names | Colors in Scorebar
+*Syntax:* scores= keys | [reserved] | initial_score | Names | Colors in Scorebar
 
 For the sample above, vital and plot will shown in scorebar because has "Names", while Handtohand and Archery are not.
 Hidden score are usefull simple for story/links puzzles. 
@@ -145,7 +145,19 @@ text=Guru:: The last one, shall bring us to Grinfico nuts and bolts
 next=1
 ```
 #### text
+
+*Syntax:* text=Text
+
+To use header/character names use :: as delimeter. Only first field that will be use.
+
+	text=Once upon a time, the guru said...
+	text=Guru:: The one will lead you to The lessons
+
 #### caption
+
+*Syntax:* caption=Text
+
+See Text. But caption has no prompt
 
 ### Interaction
 
@@ -159,7 +171,13 @@ button=doors|Back to classroom
 ```
 
 #### button
+
+*Syntax:* button=destination|Shown text
+
 #### hbutton
+
+*Syntax:* hbutton=destination|Shown text
+
 #### spot
 
 ```ini
@@ -173,23 +191,54 @@ spot=lesson3|563|245|72|100
 spot=clue|702|285|74|95
 ```
 
+*Syntax:* spot=destination|left|top|width|height
+
+To answer a circular spot; Spot was only in retangular.
+
 ### Sprites and scene
 
 #### scene
+
+*Syntax:* scene=filename.ext
+
+jpg,png,bmp,gif are welcome
+
 #### png
+
+*Syntax:* png=filename.ext|left|top|width|height
+
+jpg,png,bmp,gif are welcome
+
 
 ### Medias
 
 #### gif
+
+*Syntax:* gif=filename.gif|left|top|width|height
+
 #### mp3
+
+*Syntax:* mp3=filename.mp3
+
+.mp3,.wav are welcome
+
 #### vid
+
+*Syntax:* vid=filename.mp4|left|top|width|height
 
 ### Effect
 
 #### beep
+
+*Syntax:* beep=frequency|duration
+
 #### shake
+
+*Syntax:* shake=second(s)
+
 #### wait
 
+*Syntax:* wait=second(s)
 
 ### Backend
 
@@ -209,9 +258,33 @@ goto=doors
 ```
 
 #### condition
+
+*Syntax:* condition=score_to_evaluate|score|if_not_destination
+
 #### goto
+
+*Syntax:* goto=destination
+
 #### next
+
+*Syntax:* next=(any)
+
+Move to next section if finished (forward.)
+
 #### nosave
+
+*Syntax:* nosave=(any)
+
+Disable save functions. Save only shown when scene is defined. Heres how to disabled
+
 #### prev
+
+*Syntax:* next=(any)
+
+Move to previous section if finished (backward.)
+
 #### score
 
+*Syntax:* score=score|score_field
+
+Without `score_field` the score goes to main score
