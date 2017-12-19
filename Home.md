@@ -25,6 +25,9 @@ cover=Loc.jpg
 welcome_wait=2
 ```
 
+---
+##Config
+
 ### Setting Directives
 
 #### title
@@ -130,6 +133,7 @@ The built-in scores can't be changed (Score, and lapse)
 
 All The scores can be use as conditions directives in your story.
 
+---
 ## Storylines
 
 ### Text
