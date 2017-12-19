@@ -26,7 +26,7 @@ welcome_wait=2
 ```
 
 ---
-##Config
+## Config
 
 ### Setting Directives
 
@@ -64,7 +64,6 @@ The fontname to be use, The font is on windows font list. To use the non-listed 
 In Point. Default: 11. 
 
 The size of the font to be use. 
-
 Warning: Some adjustment might needed for fontsize larger than 16.
 
 ### Covers and branding/Personalize
