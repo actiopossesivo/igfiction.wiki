@@ -34,7 +34,7 @@ next=1
 [doors]
 scene=s4.jpg
 png=p7.png|100|220|180|180
-text=Guru:: Young Apprentice, Please make your selection...
+text=Guru:: Young Apprentice, Please make your selection.
 spot=lesson1|383|245|72|100
 spot=lesson2|473|245|72|100
 spot=lesson3|563|245|72|100
@@ -45,12 +45,12 @@ condition=clue|3|clue-not
 score=30
 shake=1
 text=Guru:: Ah!! You find this clue
-text=Guru:: I'm so proud....
+text=Guru:: I'm so proud.
 text=Guru:: The wiki is on https://github.com/actiopossesivo/igfiction
 goto=doors
 
 [clue-not]
-text=Guru:: Learn my son... learn....
+text=Guru:: Learn my son; learn!
 goto=doors
 
 [lesson1]
@@ -131,7 +131,7 @@ next=1
 png=p9.png|550|120|180|180
 png=obj2.png|60|0|140|270
 png=obj1.png|591|205|100|110
-text=Guru:: Um Grinfico um Layered um...
+text=Guru:: Um Grinfico um Layered um.
 text=Guru:: The Lamp is inserted above me, and the lampion is before me.
 text=Guru:: While the moon is on the scenery.
 next=1
@@ -142,7 +142,7 @@ text=Guru:: You also should notice this.
 text=Guru:: You CAN'T save any progress when there is no scene define as the scenery. Which usefull when you make a sequences of scenes.
 text=Guru:: The lesson of sequences in in Storyline lessons, but speaking of the devil; "Save" functions were disabled in sequences.
 text=Guru:: Go ahead if you haven't know it. The Save in menu where disabled.
-text=Guru:: but....
+text=Guru:: but..
 next=1
 
 [sprite-3]
@@ -164,13 +164,13 @@ button=doors|Back to classroom
 scene=s2.jpg
 png=p2.png|550|120|180|180
 text=Guru:: You could also use some other format as sprite, but let's call it media
-text=Guru:: Um... Grinfico... Media um...
+text=Guru:: Um.. Grinfico.. Media um...
 next=1
 
 [media-1]
 mp3=chanting.mp3
 text=Guru:: Ah!!! a sound
-text=Guru:: The others pupils are chanting...
+text=Guru:: The others pupils are chanting..
 next=1
 
 [media-2]
@@ -204,7 +204,7 @@ scene=s3.jpg
 text=Guru:: If you select this lesson fist then you'll shall became youself master.
 text=Guru:: Interactive Fictions is a storyline, a branches of story lines. A tools to never ending story.
 text=Guru:: This whole tutorial is a never ending book of choices, loop of choices.
-text=Guru:: And now we begun....
+text=Guru:: And now we begun...
 next=1
 
 [story-1]
@@ -213,7 +213,7 @@ text=Guru:: Me is a character in this story. You could create an images with 'my
 text=Guru:: and as you see me speaking thru the bubble box in Grinfico.
 text=Guru:: thats character's things shall work, by the sum of existency of the object.
 text=Guru:: So if you don't know me, you can't see me
-text=Some Guru:: You see no me...
+text=Some Guru:: You see no me.
 text=Some Guru:: Realy no me!
 text=Guru:: Now you see me!
 next=1
@@ -231,7 +231,7 @@ next=1
 
 [story-4]
 text=Guru:: Use the force, Luke!
-text=Guru:: Ups... sorry
+text=Guru:: Ups! sorry
 text=Guru:: View the code my young apprentice, view the 'scenario.ini'
 next=1
 
@@ -252,13 +252,13 @@ png=p7.png|500|220|180|180
 score=100
 beep=880,200
 shake=1
-text=Guru:: Ah! had a bless....
+text=Guru:: Ah! had a bless!
 text=Guru:: I give you 100. but you could only recieve it once in every turns.
 goto=story-5
 
 [select3]
 png=p6.png|500|220|180|180
-text=Guru:: I accepted your request. Now answer this...
+text=Guru:: I accepted your request. Now answer this
 text=Guru:: 2 + 2 x 3 =
 hbutton=answer1|8
 hbutton=answer2|12
@@ -279,7 +279,7 @@ text=Guru:: My apprentice, you lack of concentration is distrubing.
 goto=select3
 
 [select3-after]
-text=Guru:: No matter what stupid are you...
+text=Guru:: No matter what stupid are you.
 text=You:: I answer the correct one.
 text=Guru:: Whatever stuborn are you. We shall continue
 next=1
@@ -291,7 +291,7 @@ button=doors|Back to classroom
 [score]
 scene=s1.jpg
 png=p2.png|500|220|180|180
-text=Guru:: Let' me meditated first...
+text=Guru:: Let' me meditated first.
 next=1
 
 [score-topic]
@@ -331,7 +331,7 @@ next=2
 [scoring2]
 png=p8.png|500|220|180|180
 text=You:: So where is the lesson?
-text=Guru:: Oh My... emptiness is something, while everything is
+text=Guru:: Oh My.. emptiness is something, while everything is
 text=Guru:: You shall try the Wiki
 score=1|clue
 goto=score-topic
