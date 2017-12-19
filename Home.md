@@ -1,4 +1,3 @@
-{:toc max_level=3 }
 # Grinfico Wiki
 
 ## .Ini file format
