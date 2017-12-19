@@ -63,6 +63,8 @@ The fontname to be use, The font is on windows font list. To use the non-listed 
 #### fontsize
 In Point. Default: 11. 
 
+*Syntax:* fontsize=point
+
 The size of the font to be use. 
 
 Warning: Some adjustment might needed for fontsize larger than 16.
@@ -72,21 +74,31 @@ Warning: Some adjustment might needed for fontsize larger than 16.
 #### cover
 No Default
 
+*Syntax:* cover=filename.ext
+
 The image file that act as the cover. use width and height of the Playarea. If the file doesn't exits. Grinfico will use
 bgcolor and Title to make the covers.
 
+.png,.jpg,.bmp are welcome
+
 #### welcome_wait
 Defaut: 1 
+
+*Syntax:* welcome_wait=second(s)
 
 How much seconds to wait in cover area. Yes, Pretty dumb. 
 
 #### sbbgcolor
 Default: none
 
-Scorebar background.
+*Syntax:* sbbgimg = 112233
+
+HexColor. Scorebar background.
 
 #### sbbgimg
 Default: none
+
+*Syntax:* sbbgimg = filename.png
 
 You can replace the scorebar background with your own header/background. The default setup of scorebar size are
 Width = Playarea's `Width`, Height = `FontSize` * 3
@@ -94,16 +106,23 @@ Width = Playarea's `Width`, Height = `FontSize` * 3
 #### bgdialog_img
 Default: none
 
+*Syntax:* bgdialog_img = filename.png
+
 The dialog background.
 
 #### vbtn_width
 Default=360
 
-The width of vertical buttons (Button=)
+*Syntax:* vbtn_width=pixel_width
+
+In Pixel. The width of vertical buttons (Button=). The height is 2 * fontsize.
+
 #### hbtn_width
 Default=150
 
-the width of horizontal buttons (hbutton=)
+*Syntax:* hbtn_width=pixel_width
+
+In Pixel. The width of horizontal buttons (hbutton=). The height is 2 * fontsize.
 
 #### hcolor
 Default: ff00ff
