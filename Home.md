@@ -313,4 +313,12 @@ Move to previous section if finished (backward.)
 
 *Syntax:* score=score|score_field
 
+``` ini
+score=30
+```
 Without `score_field` the score goes to main score
+
+``` ini
+score=30|gold
+```
+Score will add to `gold`
