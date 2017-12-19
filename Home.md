@@ -26,7 +26,7 @@ welcome_wait=2
 ```
 
 ---
-## Config
+##Config
 
 ### Setting Directives
 
@@ -64,6 +64,7 @@ The fontname to be use, The font is on windows font list. To use the non-listed 
 In Point. Default: 11. 
 
 The size of the font to be use. 
+
 Warning: Some adjustment might needed for fontsize larger than 16.
 
 ### Covers and branding/Personalize
@@ -106,15 +107,20 @@ the width of horizontal buttons (hbutton=)
 
 #### hcolor
 Default: ff00ff
+
 In Hex-Color. The colour of the dialog's header. Usually, character's name.
 
 #### tcolor
 Default: dddddd
+
 In Hex-Color. The colour of the dialog's text
 
 #### scores
 Default: None
-To setup custome score, please define:
+
+*Syntax:* scores= keys | [reserved] | initial_score | Names | Colors in Scorebar
+
+To setup custome score, please define it like this:
 
 ```ini
 scores=vital||0|Gauge|FFFFFF
@@ -122,8 +128,6 @@ scores=plot||0|Plots|FFFF00
 scores=Handtohand||0||
 scores=Archery||0||
 ```
-
-*Syntax:* scores= keys | [reserved] | initial_score | Names | Colors in Scorebar
 
 For the sample above, vital and plot will shown in scorebar because has "Names", while Handtohand and Archery are not.
 Hidden score are usefull simple for story/links puzzles. 
