@@ -19,10 +19,12 @@ welcome_wait=2
 
 #### title
 Default: Untitled
+
 The Title of the fictions, for something that never end. 
 
 #### keyword
 Default: Untitled, or the title minus non-leters character
+
 The Keywords of your works, used for saved progres, and other tagging that needed latter.
 
 #### width
@@ -36,12 +38,14 @@ In Pixel, Default: 480
 The Height of PlayArea
 
 #### bgcolor
-Background of PlayArea. HexColor, Default: 333333
+HexColor, Default: 333333
+
+Background of PlayArea. 
 
 #### fontname
-The fontname to be use, The font is on windows font list. Default: Clear Sans.
+Default: Clear Sans.
 
-To use the non-listed font you can embed a true-type font file inside the Work directory.
+The fontname to be use, The font is on windows font list. To use the non-listed font you can embed a true-type font file inside the Work directory.
 
 #### fontsize
 In Point. Default: 11. 
@@ -99,32 +103,105 @@ In Hex-Color. The colour of the dialog's text
 #### scores
 Default: None
 To setup custome score, please define:
+
 ```ini
 scores=vital||0|Gauge|FFFFFF
 scores=plot||0|Plots|FFFF00
 scores=Handtohand||0||
 scores=Archery||0||
 ```
+
 Syntax: keys | [reserved] | initial_score | Names | Colors in Scorebar
 
-## Sections
+For the sample above, vital and plot will shown in scorebar because has "Names", while Handtohand and Archery are not.
+Hidden score are usefull simple for story/links puzzles. 
+
+The built-in scores can't be changed (Score, and lapse)
+
+All The scores can be use as conditions directives in your story.
+
+## Storylines
+
+### Text
+
+```ini
+[intro-1]
+scene=s4.jpg
+png=p5.png|100|220|180|180
+text=Guru:: For you there is a three door
+text=Guru:: The First one, will lead you to The Storyline lessons
+text=Guru:: The Second  door, will give you an Game lessons
+text=Guru:: The last one, shall bring us to Grinfico nuts and bolts
+next=1
+```
+#### text
+#### caption
+
+### Interaction
+
+```ini
+[lesson1]
+scene=s3.jpg
+png=p4.png|500|220|180|180
+png=les1-title.png|200|0|400|239
+button=story|Begin The lesson
+button=doors|Back to classroom
+```
+
+#### button
+#### hbutton
+#### spot
+
+```ini
+[doors]
+scene=s4.jpg
+png=p7.png|100|220|180|180
+text=Guru:: Young Apprentice, Please make your selection...
+spot=lesson1|383|245|72|100
+spot=lesson2|473|245|72|100
+spot=lesson3|563|245|72|100
+spot=clue|702|285|74|95
+```
+
+### Sprites and scene
+
+#### scene
+#### png
+
+### Medias
+
+#### gif
+#### mp3
+#### vid
+
+### Effect
 
 #### beep
-#### button
-#### caption
+#### shake
+#### wait
+
+
+### Backend
+
+```ini
+[clue]
+condition=clue|3|clue-not
+score=30
+shake=1
+text=Guru:: Ah!! You find this clue
+text=Guru:: I'm so proud....
+text=Guru:: The wiki is on https://github.com/actiopossesivo/igfiction
+goto=doors
+
+[clue-not]
+text=Guru:: Learn my son... learn....
+goto=doors
+```
+
 #### condition
-#### gif
 #### goto
-#### hbutton
-#### mp3
 #### next
 #### nosave
-#### png
 #### prev
-#### scene
 #### score
-#### shake
-#### spot
-#### text
-#### vid
-#### wait
+
